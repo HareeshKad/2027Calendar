@@ -17,7 +17,10 @@
 <p class="kicker"><a href="../">The God Question</a> · No. 12 · December</p>
 <h1>The Argument from Divine Hiddenness</h1>
 <p class="question">If a loving God exists, why is God so hard to find?</p>
-<figure class="picture"><figcaption>Light shows through every gap in the stone screen. Is something hidden behind it, or is the screen all there is?</figcaption></figure>
+<figure class="picture">
+<img src="../assets/december.jpg" width="1500" height="1000" alt="Warm amber light glowing from behind a carved stone jaali screen in the shape of a tree, the source of the light unseen.">
+<figcaption>Light shows through every gap in the stone screen. Is something hidden behind it, or is the screen all there is?</figcaption>
+</figure>
 </div>
 </header>
 
@@ -25,7 +28,7 @@
 
 <section>
 <h2>The picture</h2>
-<p class="lead">Picture warm light behind a carved stone jaali screen.</p>
+<p class="lead">Picture warm light glowing behind a carved stone jaali screen, its source never seen.</p>
 <p>The screen hides the light, yet the light shows through every gap. Is something hidden behind it, or is the screen all there is?</p>
 </section>
 
@@ -37,7 +40,7 @@
 <li><strong>But some people, open and sincere, do not believe,</strong> through no resistance of their own.</li>
 <li><strong>So a perfectly loving God does not exist.</strong></li>
 </ol>
-<p style="margin-top: 14px">December closes the series with an argument against God, so the year ends on the question rather than an answer.</p>
+<p style="margin-top: 14px">December closes the series with an argument against God, so the year ends on the question rather than an answer. It targets a loving, personal God, as in Christianity, Islam and bhakti; it passes by an impersonal Brahman, which was never expected to seek us out.</p>
 </section>
 
 <section class="debate">
@@ -107,9 +110,10 @@ Arranged by Hareesh Kadlabalu
 </footer>
 
 <script>
+var CTX = "Context: this question comes from December’s page of “The God Question”, a twelve-month series on the arguments for and against the existence of God, with the strongest replies from East and West. This month’s argument is The Argument from Divine Hiddenness: If a loving God exists, why is God so hard to find? Please give both the case and the replies fairly, including Indian and other Eastern views where they apply, and let me decide for myself.\nPage: https://hareeshkad.github.io/2027Calendar/december/";
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
-    var text = b.previousElementSibling.textContent;
+    var text = b.previousElementSibling.textContent + '\n\n' + CTX;
     var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
     try { navigator.clipboard.writeText(text).then(done, function () {}); } catch (e) {}
   });

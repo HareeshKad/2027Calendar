@@ -18,7 +18,7 @@
 <h1>The Fine-Tuning Argument</h1>
 <p class="question">Is the universe set too precisely to be an accident?</p>
 <figure class="picture">
-<img src="../assets/july.jpg" width="1200" height="1200" alt="A sunflower head in close-up on a dark ground, its seeds packed in interlocking spirals.">
+<img src="../assets/july.jpg" width="1500" height="1000" alt="A sunflower head in close-up against a dark ground, its seeds packed in interlocking spirals and ringed by golden petals.">
 <figcaption>Only one angle packs the seeds without gaps. Is the universe’s balance set by someone, or by a deeper law?</figcaption>
 </figure>
 </div>
@@ -110,9 +110,10 @@ Arranged by Hareesh Kadlabalu
 </footer>
 
 <script>
+var CTX = "Context: this question comes from July’s page of “The God Question”, a twelve-month series on the arguments for and against the existence of God, with the strongest replies from East and West. This month’s argument is The Fine-Tuning Argument: Is the universe set too precisely to be an accident? Please give both the case and the replies fairly, including Indian and other Eastern views where they apply, and let me decide for myself.\nPage: https://hareeshkad.github.io/2027Calendar/july/";
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
-    var text = b.previousElementSibling.textContent;
+    var text = b.previousElementSibling.textContent + '\n\n' + CTX;
     var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
     try { navigator.clipboard.writeText(text).then(done, function () {}); } catch (e) {}
   });

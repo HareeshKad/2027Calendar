@@ -17,7 +17,10 @@
 <p class="kicker"><a href="../">The God Question</a> · No. 10 · October</p>
 <h1>The Argument from Reason</h1>
 <p class="question">If our minds were shaped to survive, why trust them to find truth?</p>
-<figure class="picture"><figcaption>A key fits its lock. Was it cut to fit, or worn into fit over the ages?</figcaption></figure>
+<figure class="picture">
+<img src="../assets/october.jpg" width="1500" height="1000" alt="Round brass spectacles resting on an old open Sanskrit book; through one lens a line comes into focus: śraddhāvān labhate jñānam.">
+<figcaption>We see everything through them, and cannot take them off to check. Were they made to show the truth, or only to get us by?</figcaption>
+</figure>
 </div>
 </header>
 
@@ -25,8 +28,8 @@
 
 <section>
 <h2>The picture</h2>
-<p class="lead">Picture an old brass key turning in an ancient lock.</p>
-<p>Our minds fit the world remarkably well, like a key in its lock. The question is how the fit came about: cut by a maker, or worn into shape over countless generations.</p>
+<p class="lead">Picture an old pair of brass spectacles resting on an open Sanskrit book.</p>
+<p>Reason is like a pair of glasses we can never take off. We see everything through them, including the glasses themselves, so we cannot step outside to check whether they show the world truly or only well enough to get by. Through one lens a line of the Gita comes into focus: śraddhāvān labhate jñānam, “the one who has faith gains knowledge” (4.39). Every act of reasoning begins with some trust in reason.</p>
 </section>
 
 <section>
@@ -53,14 +56,14 @@
 <div class="item"><h3>Truth helps survival</h3><p>Seeing where the lion really is keeps you alive. Over time, accurate beliefs usually pay.</p></div>
 <div class="item"><h3>We test reason against the world</h3><p>Science checks beliefs against reality and corrects its errors. Trust is earned, not assumed.</p></div>
 <div class="item"><h3>Minds with the expected bugs</h3><p>Illusions and biases are what evolution, not a perfect designer, would leave behind.</p></div>
-<div class="item"><h3>Knowledge that works</h3><p>Dharmakirti: knowledge is trustworthy when it leads to successful action. No guarantee from above is needed.</p></div>
+<div class="item"><h3>Knowledge that works</h3><p>Dharmakirti: knowledge is trustworthy when it leads to successful action. The Mimamsa school held that knowledge is valid by default until shown false. Neither needs a guarantee from above.</p></div>
 </div>
 </section>
 
 <section>
 <h2>The question in miniature</h2>
 <p>A hiker trusts her map because it keeps leading her to water and down safe paths, not because she knows who drew it. Each success is a small test passed.</p>
-<p>Critics of the argument say reason earns our trust the same way: through prediction, correction and success. Defenders reply that every test is judged by reason itself, so the trust has to start somewhere, and the question is where.</p>
+<p>Critics of the argument say reason earns our trust the same way: through prediction, correction and success. Defenders reply that every test is read through the same glasses, so the trust has to start somewhere. The argument then becomes a choice between two stories: in one, unguided evolution leaves us little reason to trust our deepest beliefs; in the other, a rational source made minds to fit the world.</p>
 </section>
 
 <section>
@@ -107,9 +110,10 @@ Arranged by Hareesh Kadlabalu
 </footer>
 
 <script>
+var CTX = "Context: this question comes from October’s page of “The God Question”, a twelve-month series on the arguments for and against the existence of God, with the strongest replies from East and West. This month’s argument is The Argument from Reason: If our minds were shaped to survive, why trust them to find truth? Please give both the case and the replies fairly, including Indian and other Eastern views where they apply, and let me decide for myself.\nPage: https://hareeshkad.github.io/2027Calendar/october/";
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
-    var text = b.previousElementSibling.textContent;
+    var text = b.previousElementSibling.textContent + '\n\n' + CTX;
     var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
     try { navigator.clipboard.writeText(text).then(done, function () {}); } catch (e) {}
   });

@@ -110,9 +110,10 @@ Arranged by Hareesh Kadlabalu
 </footer>
 
 <script>
+var CTX = "Context: this question comes from February’s page of “The God Question”, a twelve-month series on the arguments for and against the existence of God, with the strongest replies from East and West. This month’s argument is The Teleological Argument: Does purpose in nature need a mind behind it? Please give both the case and the replies fairly, including Indian and other Eastern views where they apply, and let me decide for myself.\nPage: https://hareeshkad.github.io/2027Calendar/february/";
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
-    var text = b.previousElementSibling.textContent;
+    var text = b.previousElementSibling.textContent + '\n\n' + CTX;
     var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
     try { navigator.clipboard.writeText(text).then(done, function () {}); } catch (e) {}
   });

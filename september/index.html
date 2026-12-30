@@ -17,7 +17,10 @@
 <p class="kicker"><a href="../">The God Question</a> · No. 09 · September</p>
 <h1>The Kalam Argument</h1>
 <p class="question">Did the universe have a beginning, and does a beginning need a cause?</p>
-<figure class="picture"><figcaption>Every ripple starts somewhere. Did the universe begin with a touch, or has the water always moved?</figcaption></figure>
+<figure class="picture">
+<img src="../assets/september.jpg" width="1500" height="1000" alt="A single drop of water rebounding from still, dark water at night, rings spreading out from the point where it struck.">
+<figcaption>Every ripple starts somewhere. Did the universe begin with a touch, or has the water always moved?</figcaption>
+</figure>
 </div>
 </header>
 
@@ -25,8 +28,8 @@
 
 <section>
 <h2>The picture</h2>
-<p class="lead">Picture a single ripple spreading across still, dark water from one point.</p>
-<p>A ripple has a beginning, and something set it moving. The argument asks whether the universe is like that. The Indian counter-view, cycles of creation and dissolution with no first moment, is the water that was never still.</p>
+<p class="lead">Picture a single drop rebounding from still, dark water at night, its rings spreading out from the point where it struck.</p>
+<p>A ripple has a beginning, and something set it moving, though here the cause is out of the frame. The argument asks whether the universe is like that. The Indian counter-view, cycles of creation and dissolution with no first moment, is the water that was never still.</p>
 </section>
 
 <section>
@@ -66,10 +69,10 @@
 <section>
 <h2>A short history</h2>
 <div class="history">
+<div><span class="when">c. 530 · the first form</span><h3>Philoponus against eternity</h3><p>John Philoponus, a Christian philosopher in Alexandria, argued against Aristotle that the world cannot be eternal, since an infinite past would be an infinity already gone through.</p></div>
 <div><span class="when">c. 850 · the Jain reply</span><h3>Jinasena’s question</h3><p>In the Mahapurana he asked: if God made the world, where was God before creation, and why would a perfect being want to create at all?</p></div>
-<div><span class="when">c. 1095 · the first form</span><h3>Al-Ghazali’s infinite past</h3><p>An endless past would mean an infinite number of days already completed, which he held impossible. So the world had a beginning, and a cause.</p></div>
-<div><span class="when">1965 · the evidence</span><h3>The afterglow of the Big Bang</h3><p>Penzias and Wilson found the cosmic microwave background, the cooled light of a hot, dense early universe, persuading most physicists that the cosmos had a hot beginning.</p></div>
-<div><span class="when">1979 · the revival</span><h3>Craig’s Kalam</h3><p>William Lane Craig revived the medieval argument, pairing al-Ghazali’s case against an infinite past with Big Bang cosmology.</p></div>
+<div><span class="when">c. 1095 · the Islamic form</span><h3>Al-Ghazali’s infinite past</h3><p>An endless past would mean an infinite number of days already completed, which he held impossible. So the world had a beginning, and a cause.</p></div>
+<div><span class="when">1965 · the evidence</span><h3>The afterglow of the Big Bang</h3><p>Penzias and Wilson found the cosmic microwave background, the cooled light of a hot, dense early universe, persuading most physicists that the cosmos had a hot beginning. In 1979 William Lane Craig joined this to al-Ghazali’s logic and revived the argument.</p></div>
 </div>
 </section>
 
@@ -107,9 +110,10 @@ Arranged by Hareesh Kadlabalu
 </footer>
 
 <script>
+var CTX = "Context: this question comes from September’s page of “The God Question”, a twelve-month series on the arguments for and against the existence of God, with the strongest replies from East and West. This month’s argument is The Kalam Argument: Did the universe have a beginning, and does a beginning need a cause? Please give both the case and the replies fairly, including Indian and other Eastern views where they apply, and let me decide for myself.\nPage: https://hareeshkad.github.io/2027Calendar/september/";
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
-    var text = b.previousElementSibling.textContent;
+    var text = b.previousElementSibling.textContent + '\n\n' + CTX;
     var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
     try { navigator.clipboard.writeText(text).then(done, function () {}); } catch (e) {}
   });
