@@ -90,3 +90,23 @@ footer nav { display: flex; justify-content: space-between; font-family: var(--m
   .months li { grid-template-columns: 40px 1fr; }
   .months .month { grid-column: 2; }
 }
+
+/* richer pages */
+dl.ideas { margin: 0; display: grid; grid-template-columns: 220px 1fr; gap: 12px 24px; }
+dl.ideas dt { font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.25; color: var(--ink); }
+dl.ideas dd { margin: 0; color: var(--ink-2); }
+.step { margin-bottom: 22px; }
+.step h3 { display: flex; gap: 12px; align-items: baseline; }
+.step h3 .n { font-family: var(--mono); font-size: 14px; font-weight: 500; color: var(--gold); }
+.fig { margin: 22px 0 30px; padding: 20px; background: #F8F4EC; border: 1px solid var(--rule); border-radius: 8px; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.god { }
+.god p:first-of-type { font-size: 19px; }
+.reading { list-style: none; margin: 0; padding: 0; }
+.reading li { padding: 10px 0; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: 16px; }
+.reading li:first-child { border-top: 0; }
+.reading a { font-family: var(--serif); font-size: 21px; font-weight: 600; }
+.reading .src { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; color: var(--muted); margin-left: 6px; }
+main p a, main dd a, main li a { text-decoration-thickness: 1px; text-underline-offset: 2px; }
+@media (max-width: 640px) { dl.ideas { grid-template-columns: 1fr; gap: 2px 0; } dl.ideas dd { margin-bottom: 12px; } }
